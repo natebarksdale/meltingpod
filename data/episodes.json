@@ -1,4 +1,42 @@
 [
+        {
+    "number": 19,
+    "slug": "truth-lies-and-immigration-statistics",
+    "title": "Truth, Lies, and Immigration Statistics, with Marc Rosenblum",
+    "date": "November 19, 2026",
+    "duration": "52 min",
+    "description": "For many years, Marc Rosenblum was in charge of immigration statistics at the Department of Homeland Security, where he measured some of the most controversial numbers in America: How many undocumented immigrants live here? How many people crossed the border without permission? How many people are being deported? Now he can speak publicly about what it’s like to be the embattled guardian of objective facts. If you’ve ever wondered (1) whether our government runs on data vs. vibes, (2) where federal statistical officials go to drink, or (3) how Doug sounds when impersonating Chuck Schumer, then this is the episode for you.",
+    "art19_id": "521b7896-cc7f-4619-be6d-30aac4335237",
+    "youtube": "https://youtu.be/5QQ-UbPkd8I",
+    "image": null,
+    "image_alt": null,
+    "summary": "<p>For many years, Marc Rosenblum was in charge of immigration statistics at the Department of Homeland Security, where he measured some of the most controversial numbers in America: How many undocumented immigrants live here? How many people crossed the border without permission? How many people are being deported?</p><p>Now he can speak publicly about what it’s like to be the embattled guardian of objective facts. If you’ve ever wondered (1) whether our government runs on data vs. vibes, (2) where federal statistical officials go to drink, or (3) how Doug sounds when impersonating Chuck Schumer, then this is the episode for you.</p>",
+    "chapters": null,
+    "guest": {
+      "name": "Marc Rosenblum",
+      "role": "Former Executive Director of the Office of Homeland Security Statistics, Department of Homeland Security",
+      "initials": "MR"
+    },
+    "resources": [
+      {"title": "Operation Metro Surge Truth Council releases report", "source": "MPR News", "date": "Nov. 2026", "url": "https://www.mprnews.org/story/2026/11/02/operation-metro-surge-truth-council-releases-report", "category": "learn"},
+      {"title": "The Man in Charge of Immigration Data Just Resigned", "source": "The Atlantic", "date": "Aug. 2026", "url": "https://www.theatlantic.com/politics/2026/08/trump-dhs-deportation-data-ice/688220/", "category": "learn"},
+      {"title": "Following Years of High Border Arrivals, the U.S. Unauthorized Immigrant Population Hits New Peak", "source": "Migration Policy Institute", "date": "July 2026", "url": "https://www.migrationpolicy.org/commentary/us-unauthorized-immigrant-population-new-peak", "category": "learn"},
+      {"title": "As Trump pushes deportations, immigration data becomes harder to find", "source": "Associated Press", "date": "Mar. 2026", "url": "https://apnews.com/article/trump-immigration-data-numbers-deportations-000a289890193c94474f19b877eb37d1", "category": "learn"},
+      {"title": "U.S. Deportations and “Self-Deportations” in the First 18 Months of the Second Trump Term", "source": "Migration Policy Institute", "date": "Oct. 2026", "url": "https://www.migrationpolicy.org/publication/us-deportations-second-trump", "category": "learn"},
+      {"title": "Immigrants Still Use Much Less Welfare Than Native-Born Americans", "source": "Cato Institute", "date": "Jan. 2026", "url": "https://www.cato.org/blog/immigrants-still-use-much-less-welfare-native-born-americans", "category": "learn"},
+      {"title": "#AfghanEvac", "description": "working to ensure the U.S. keeps its promise to our Afghan allies", "url": "https://afghanevac.org/", "category": "give", "scope": "national"},
+      {"title": "Asylum Seeker Advocacy Project", "description": "the country’s largest membership organization of asylum seekers, working together for change", "url": "https://asaptogether.org/", "category": "give", "scope": "national"},
+      {"title": "Black Alliance for Just Immigration (BAJI)", "description": "organizing and advocating for racial, social and economic justice", "url": "https://baji.org/", "category": "give", "scope": "national"},
+      {"title": "Haitian Bridge Alliance", "description": "providing humanitarian, legal, and social services", "url": "https://haitianbridgealliance.org/", "category": "give", "scope": "national"},
+      {"title": "International Refugee Assistance Project (IRAP)", "description": "strategic litigation and advocacy to uphold the rights of people seeking safety", "url": "https://refugeerights.org/", "category": "give", "scope": "national"},
+      {"title": "Justice Action Center", "description": "immigrant justice through litigation and storytelling", "url": "https://justiceactioncenter.org/", "category": "give", "scope": "national"},
+      {"title": "Al Otro Lado", "description": "legal and humanitarian support to refugees, deportees, and other migrants in the U.S. and Tijuana", "url": "https://www.alotrolado.org", "category": "give", "scope": "local"},
+      {"title": "Catholic Charities Rio Grande Valley", "description": "providing assistance to the poor and most vulnerable populations in the Rio Grande Valley community", "url": "https://catholiccharitiesrgv.org/", "category": "give", "scope": "local"},
+      {"title": "Las Americas Immigrant Advocacy Center", "description": "free and low-cost legal services to immigrants and refugees in West Texas, New Mexico, and Ciudad Juarez, Mexico", "url": "https://www.las-americas.org/", "category": "give", "scope": "local"},
+      {"title": "Support an immigration service provider near you", "description": null, "url": "https://www.immigrationadvocates.org/nonprofit/legaldirectory/", "category": "give", "scope": "local"}
+    ],
+    "transcript": null
+  },
       {
     "number": 18,
     "slug": "real-talk-about-latino-voters",
