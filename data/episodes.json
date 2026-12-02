@@ -1,4 +1,145 @@
 [
+          {
+    "number": 20,
+    "slug": "the-last-immigration-commissioner",
+    "title": "The Last Immigration Commissioner, with Jim Ziglar",
+    "date": "December 2, 2026",
+    "duration": "69 min",
+    "description": "When President George W. Bush tapped Jim Ziglar as the nation’s top immigration official, he had big plans to restructure and modernize the Immigration and Naturalization Service (INS). Thirty-eight days into the job came 9/11. Suddenly the Bush Administration was planning to create a huge new government entity—the Department of Homeland Security—and Jim opposed it as a nascent national police force and a danger to liberty. Jim brings us inside those critical months of internal debate and intrigue, where he found himself time and again on the losing side of arguments about the constitutional limits of presidential power. We also learn about his remarkable career, from his first job in Washington in 1964 to his role in the Clinton impeachment. Jim speaks candidly and forcefully about the value that immigrants bring to America, and the paradox of enforcing laws that are broken.",
+    "art19_id": "5c60fa66-ed06-4d3c-86c9-459bd8d31304",
+    "youtube": "https://youtu.be/ZK75iuZBbnA",
+    "image": null,
+    "image_alt": null,
+    "summary": "<p>When President George W. Bush tapped Jim Ziglar as the nation’s top immigration official, he had big plans to restructure and modernize the Immigration and Naturalization Service (INS). Thirty-eight days into the job came 9/11. Suddenly the Bush Administration was planning to create a huge new government entity—the Department of Homeland Security—and Jim opposed it as a nascent national police force and a danger to liberty.</p><p>Jim brings us inside those critical months of internal debate and intrigue, where he found himself time and again on the losing side of arguments about the constitutional limits of presidential power. We also learn about his remarkable career, from his first job in Washington in 1964 to his role in the Clinton impeachment. Jim speaks candidly and forcefully about the value that immigrants bring to America, and the paradox of enforcing laws that are broken.</p>",
+    "chapters": null,
+    "guest": {
+      "name": "Jim Ziglar",
+      "role": "Former Commissioner, Immigration and Naturalization Service",
+      "initials": "JZ"
+    },
+    "resources": [
+      {
+        "title": "ICE’s Deals With Local Police Just Topped 2,500. Here's What Changes by December",
+        "source": "Latin Times",
+        "date": "Sept. 2026",
+        "url": "https://www.latintimes.com/ices-deals-local-police-just-topped-2500-heres-what-changes-december-599304",
+        "category": "learn"
+      },
+      {
+        "title": "Department’s Mission Was Undermined From Start",
+        "source": "Washington Post",
+        "date": "Dec. 2005",
+        "url": "https://www.washingtonpost.com/archive/politics/2005/12/22/departments-mission-was-undermined-from-start/df1251f0-c7f7-442c-b71a-92a57a2351f0/",
+        "category": "learn"
+      },
+      {
+        "title": "Homeland Security 25 Years Later: Time to Rethink and Rebuild?",
+        "source": "Jeh Johnson, Lawfare",
+        "date": "Sept. 2026",
+        "url": "https://www.lawfaremedia.org/article/homeland-security-25-years-later--time-to-rethink-and-rebuild",
+        "category": "learn"
+      },
+      {
+        "title": "Obama to Dismantle Visitor Registry Before Trump Can Revive It",
+        "source": "New York Times",
+        "date": "Dec. 2016",
+        "url": "https://www.nytimes.com/2016/12/22/nyregion/obama-to-dismantle-visitor-registry-before-trump-can-revive-it.html",
+        "category": "learn"
+      },
+      {
+        "title": "The Closing of the American Border: Terrorism, Immigration, and Security Since 9/11",
+        "source": "Edward Alden, Council on Foreign Relations",
+        "date": "2008",
+        "url": "https://www.cfr.org/books/closing-american-border",
+        "category": "learn"
+      },
+      {
+        "title": "Bush's Law: The Remaking of American Justice",
+        "source": "Eric Lichtblau, Penguin Random House",
+        "date": "2008",
+        "url": "https://www.penguinrandomhouse.com/books/101374/bushs-law-by-eric-lichtblau/",
+        "category": "learn"
+      },
+      {
+        "title": "Fears of a Setting Sun: The Disillusionment of America's Founders",
+        "source": "Dennis C. Rasmussen, Princeton University Press",
+        "date": "2021",
+        "url": "https://press.princeton.edu/isbn/9780691211060",
+        "category": "learn"
+      },
+      {
+        "title": "#AfghanEvac",
+        "description": "working to ensure the U.S. keeps its promise to our Afghan allies",
+        "url": "https://afghanevac.org/",
+        "category": "give",
+        "scope": "national"
+      },
+      {
+        "title": "Asylum Seeker Advocacy Project",
+        "description": "the country’s largest membership organization of asylum seekers, working together for change",
+        "url": "https://asaptogether.org/",
+        "category": "give",
+        "scope": "national"
+      },
+      {
+        "title": "Black Alliance for Just Immigration (BAJI)",
+        "description": "organizing and advocating for racial, social and economic justice",
+        "url": "https://baji.org/",
+        "category": "give",
+        "scope": "national"
+      },
+      {
+        "title": "Haitian Bridge Alliance",
+        "description": "providing humanitarian, legal, and social services",
+        "url": "https://haitianbridgealliance.org/",
+        "category": "give",
+        "scope": "national"
+      },
+      {
+        "title": "International Refugee Assistance Project (IRAP)",
+        "description": "strategic litigation and advocacy to uphold the rights of people seeking safety",
+        "url": "https://refugeerights.org/",
+        "category": "give",
+        "scope": "national"
+      },
+      {
+        "title": "Justice Action Center",
+        "description": "immigrant justice through litigation and storytelling",
+        "url": "https://justiceactioncenter.org/",
+        "category": "give",
+        "scope": "national"
+      },
+      {
+        "title": "Al Otro Lado",
+        "description": "legal and humanitarian support to refugees, deportees, and other migrants in the U.S. and Tijuana",
+        "url": "https://www.alotrolado.org",
+        "category": "give",
+        "scope": "local"
+      },
+      {
+        "title": "Catholic Charities Rio Grande Valley",
+        "description": "providing assistance to the poor and most vulnerable populations in the Rio Grande Valley community",
+        "url": "https://catholiccharitiesrgv.org/",
+        "category": "give",
+        "scope": "local"
+      },
+      {
+        "title": "Las Americas Immigrant Advocacy Center",
+        "description": "free and low-cost legal services to immigrants and refugees in West Texas, New Mexico, and Ciudad Juarez, Mexico",
+        "url": "https://www.las-americas.org/",
+        "category": "give",
+        "scope": "local"
+      },
+      {
+        "title": "Support an immigration service provider near you",
+        "description": null,
+        "url": "https://www.immigrationadvocates.org/nonprofit/legaldirectory/",
+        "category": "give",
+        "scope": "local"
+      }
+    ],
+    "transcript": null
+  },
         {
     "number": 19,
     "slug": "truth-lies-and-immigration-statistics",
