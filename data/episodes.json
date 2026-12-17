@@ -1,4 +1,159 @@
 [
+            {
+    "number": 21,
+    "slug": "the-reagan-amnesty",
+    "title": "The Reagan “Amnesty,” with Charles Kamasaki",
+    "date": "December 17, 2026",
+    "duration": "50 min",
+    "description": "The last time Congress delivered a path to citizenship for undocumented immigrants was way back in 1986. This changed the lives of nearly three million people – a wide majority of the undocumented population at the time. The other side of the deal was consequences for employers who hire people without papers, but this had limited impact (other than mountains of red tape). Charles Kamasaki literally wrote the book on this so-called “Reagan amnesty,” and was in many of the rooms where it happened. He’s here to tell us about the realities of legislating, how to be an effective advocate, and why it’s so important to stick around for implementation – the signing of a bill is the beginning, not the end. Charles also shares his outlook on the new Congress, and warns against trusting conventional wisdom: “It can rewrite history, and it often tries to rewrite reality.”",
+    "art19_id": "e272d736-1623-444c-aac1-b54fb12c3abf",
+    "youtube": "https://youtu.be/xflacfeT788",
+    "image": null,
+    "image_alt": null,
+    "summary": "<p>The last time Congress delivered a path to citizenship for undocumented immigrants was way back in 1986. This changed the lives of nearly three million people – a wide majority of the undocumented population at the time. The other side of the deal was consequences for employers who hire people without papers, but this had limited impact (other than mountains of red tape).</p><p>Charles Kamasaki literally wrote the book on this so-called “Reagan amnesty,” and was in many of the rooms where it happened. He’s here to tell us about the realities of legislating, how to be an effective advocate, and why it’s so important to stick around for implementation – the signing of a bill is the beginning, not the end. Charles also shares his outlook on the new Congress, and warns against trusting conventional wisdom: “It can rewrite history, and it often tries to rewrite reality.”</p>",
+    "chapters": null,
+    "guest": {
+      "name": "Charles Kamasaki",
+      "role": "Senior Cabinet Advisor, UnidosUS",
+      "initials": "CK"
+    },
+    "resources": [
+      {
+        "title": "Book by UnidosUS Senior Cabinet Advisor Charles Kamasaki revisits the long road to immigration reform",
+        "source": "UnidosUS",
+        "date": "Oct. 2019",
+        "url": "https://unidosus.org/blog/2019/10/01/immigration-reform-charles-kamasaki/",
+        "category": "learn"
+      },
+      {
+        "title": "President Signs Landmark Bill on Immigration",
+        "source": "New York Times",
+        "date": "Nov. 1986",
+        "url": "https://www.nytimes.com/1986/11/07/us/president-signs-landmark-bill-on-immigration.html",
+        "category": "learn"
+      },
+      {
+        "title": "Immigration Reform and Control Act of 1986",
+        "source": "Library of Congress",
+        "date": "July 2025",
+        "url": "https://guides.loc.gov/latinx-civil-rights/irca",
+        "category": "learn"
+      },
+      {
+        "title": "A Reagan Legacy: Amnesty For Illegal Immigrants",
+        "source": "NPR",
+        "date": "July 2010",
+        "url": "https://www.npr.org/2010/07/04/128303672/a-reagan-legacy-amnesty-for-illegal-immigrants",
+        "category": "learn"
+      },
+      {
+        "title": "IRCA in Retrospect: Guideposts for Today's Immigration Reform",
+        "source": "Migration Policy Institute",
+        "date": "Jan. 2014",
+        "url": "https://www.migrationpolicy.org/research/irca-retrospect-immigration-reform",
+        "category": "learn"
+      },
+      {
+        "title": "The Immigration Act of 1990: Unfinished Business a Quarter-Century Later",
+        "source": "Migration Policy Institute",
+        "date": "July 2016",
+        "url": "https://www.migrationpolicy.org/publication/immigration-act-1990-unfinished-business-quarter-century-later",
+        "category": "learn"
+      },
+      {
+        "title": "How the U.S. Legal Immigration System Works",
+        "source": "Migration Policy Institute",
+        "date": "Apr. 2019",
+        "url": "https://www.migrationpolicy.org/explainer/how-us-legal-immigration-system-works",
+        "category": "learn"
+      },
+      {
+        "title": "It’s Time to End the ICE Tax",
+        "source": "America's Voice",
+        "date": "Aug. 2026",
+        "url": "https://americasvoice.org/blog/its-time-to-end-the-ice-tax/",
+        "category": "learn"
+      },
+      {
+        "title": "The administration has detained 480,000 immigrants: What do we know about their children?",
+        "source": "Brookings Institution",
+        "date": "Dec. 2026",
+        "url": "https://www.brookings.edu/articles/the-administration-has-detained-480000-immigrants-what-do-we-know-about-their-children/",
+        "category": "learn"
+      },
+      {
+        "title": "#AfghanEvac",
+        "description": "working to ensure the U.S. keeps its promise to our Afghan allies",
+        "url": "https://afghanevac.org/",
+        "category": "give",
+        "scope": "national"
+      },
+      {
+        "title": "Asylum Seeker Advocacy Project",
+        "description": "the country’s largest membership organization of asylum seekers, working together for change",
+        "url": "https://asaptogether.org/",
+        "category": "give",
+        "scope": "national"
+      },
+      {
+        "title": "Black Alliance for Just Immigration (BAJI)",
+        "description": "organizing and advocating for racial, social and economic justice",
+        "url": "https://baji.org/",
+        "category": "give",
+        "scope": "national"
+      },
+      {
+        "title": "Haitian Bridge Alliance",
+        "description": "providing humanitarian, legal, and social services",
+        "url": "https://haitianbridgealliance.org/",
+        "category": "give",
+        "scope": "national"
+      },
+      {
+        "title": "International Refugee Assistance Project (IRAP)",
+        "description": "strategic litigation and advocacy to uphold the rights of people seeking safety",
+        "url": "https://refugeerights.org/",
+        "category": "give",
+        "scope": "national"
+      },
+      {
+        "title": "Justice Action Center",
+        "description": "immigrant justice through litigation and storytelling",
+        "url": "https://justiceactioncenter.org/",
+        "category": "give",
+        "scope": "national"
+      },
+      {
+        "title": "Al Otro Lado",
+        "description": "legal and humanitarian support to refugees, deportees, and other migrants in the U.S. and Tijuana",
+        "url": "https://www.alotrolado.org",
+        "category": "give",
+        "scope": "local"
+      },
+      {
+        "title": "Catholic Charities Rio Grande Valley",
+        "description": "providing assistance to the poor and most vulnerable populations in the Rio Grande Valley community",
+        "url": "https://catholiccharitiesrgv.org/",
+        "category": "give",
+        "scope": "local"
+      },
+      {
+        "title": "Las Americas Immigrant Advocacy Center",
+        "description": "free and low-cost legal services to immigrants and refugees in West Texas, New Mexico, and Ciudad Juarez, Mexico",
+        "url": "https://www.las-americas.org/",
+        "category": "give",
+        "scope": "local"
+      },
+      {
+        "title": "Support an immigration service provider near you",
+        "description": null,
+        "url": "https://www.immigrationadvocates.org/nonprofit/legaldirectory/",
+        "category": "give",
+        "scope": "local"
+      }
+    ],
+    "transcript": null
+  },
           {
     "number": 20,
     "slug": "the-last-immigration-commissioner",
